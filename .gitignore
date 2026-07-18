@@ -1,0 +1,27 @@
+# Data artifacts (generated locally — do not commit)
+*.pkl
+*.parquet
+*.h5
+*.feather
+
+# Large / generated CSV outputs (keep small docs if any)
+*.csv
+!docs/**
+
+# Notebook noise
+.ipynb_checkpoints/
+**/__pycache__/
+*.pyc
+.DS_Store
+
+# Envs / secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Outputs
+outputs/
+data/
+*.png
+*.pdf
